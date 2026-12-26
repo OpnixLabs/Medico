@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "production-website-codebase": {
+      "commit": "77442ae7ca9e17560198795bde8266c283d125b8",
+      "computedHash": "615b4f7a094adffa02740a0de0bcf55cb184f345705b32aa45d6aab92d5d6bb3",
+      "skillPath": "skills/production-website-codebase/SKILL.md",
+      "source": "AshutoshDM1/skills",
+      "sourceType": "github"
+    },
+    "rules": {
+      "commit": "77442ae7ca9e17560198795bde8266c283d125b8",
+      "computedHash": "257ee970d3512439fdce1c2b039b46edbeba4c1fb9f52e297618b05e3e576c12",
+      "skillPath": "skills/rules/SKILL.md",
+      "source": "AshutoshDM1/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
