@@ -14,6 +14,36 @@ export const rootMetadata: Metadata = {
   authors: [...metadataSiteConfig.authors],
   creator: metadataSiteConfig.creator,
   publisher: metadataSiteConfig.publisher,
+  openGraph: {
+    title: `${metadataSiteConfig.name} — Licensed Retail Pharmacy in Uttar Pradesh`,
+    description: metadataSiteConfig.ogDescription,
+    url: `${metadataSiteConfig.url}/`,
+    siteName: metadataSiteConfig.name,
+    images: [
+      {
+        url: metadataSiteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: `${metadataSiteConfig.name} — Licensed Retail Pharmacy`,
+      },
+    ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    creator: metadataSiteConfig.social.twitter,
+    title: `${metadataSiteConfig.name} — Licensed Retail Pharmacy in Uttar Pradesh`,
+    description: metadataSiteConfig.ogDescription,
+    images: [
+      {
+        url: metadataSiteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: `${metadataSiteConfig.name} — Licensed Retail Pharmacy`,
+      },
+    ],
+  },
   robots: {
     index: true,
     follow: true,

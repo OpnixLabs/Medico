@@ -122,7 +122,7 @@ export function FeedPhone() {
           <div className="flex items-center gap-2">
             <span className="relative flex size-6 items-center justify-center overflow-hidden rounded-full bg-white p-1">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="medico logo"
                 width={16}
                 height={16}
@@ -140,7 +140,7 @@ export function FeedPhone() {
         {/* Main feed photo */}
         <div className="relative w-full flex-1 overflow-hidden bg-[#123026]">
           <Image
-            src="/images/medico-feed.jpg"
+            src="/images/medico-feed.webp"
             alt="Pharmacy vitamin and wellness bottles"
             fill
             sizes="292px"
@@ -204,7 +204,7 @@ export function ExpressPhone() {
     <PhoneMockup elevated>
       <div className="relative -mt-[30px] h-[556px] w-full overflow-hidden">
         <Image
-          src="/images/medico-express.jpg"
+          src="/images/medico-express.webp"
           alt="Medico express pharmacy kit"
           fill
           sizes="292px"
@@ -225,7 +225,7 @@ export function ExpressPhone() {
           <div className="relative">
             <span className="relative flex size-8 items-center justify-center overflow-hidden rounded-full border border-white/70 bg-white p-1">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="medico logo"
                 width={20}
                 height={20}

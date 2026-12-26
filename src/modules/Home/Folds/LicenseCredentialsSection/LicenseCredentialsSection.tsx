@@ -194,7 +194,7 @@ export function LicenseCredentialsSection() {
         <div className="lg:col-span-5">
           <div className="relative flex h-full min-h-96 flex-col justify-end overflow-hidden rounded-2xl bg-neutral-950 p-6 text-white sm:p-8">
             <Image
-              src="/images/medico-express.jpg"
+              src="/images/medico-express.webp"
               alt="Licensed pharmacy counter verification"
               fill
               sizes="(max-width: 1024px) 100vw, 42vw"

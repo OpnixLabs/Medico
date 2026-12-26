@@ -28,7 +28,7 @@ export function Logo({
       )}
     >
       <Image
-        src="/logo.png"
+        src="/logo.webp"
         alt={`${siteConfig.name} logo`}
         width={size}
         height={size}

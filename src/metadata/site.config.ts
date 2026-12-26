@@ -13,7 +13,7 @@ export const metadataSiteConfig = {
   ogDescription:
     "Trusted medicines from your licensed UP pharmacy. View Form 20/21 licenses, UPPC pharmacist credentials, and weekly stock list.",
   url: siteUrl,
-  ogImage: "/logo.png",
+  ogImage: "/og-image.webp",
   keywords: [
     "UP medical shop",
     "UP FSDA pharmacy",
