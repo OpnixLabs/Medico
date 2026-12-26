@@ -136,11 +136,11 @@ export const siteConfig = {
     description:
       "View our official Drug License details, registered pharmacist credentials, and weekly-updated medicine stock list—or message us on WhatsApp for quick availability checks.",
     primaryCta: {
-      label: "Order on WhatsApp",
+      label: "WhatsApp Us",
       inquiryTopic: "Medicine availability & order inquiry",
     },
     secondaryCta: {
-      label: "View Licenses & Stock",
+      label: "View Licenses",
       href: "#licenses",
     },
     badges: [
@@ -494,6 +494,7 @@ export const siteConfig = {
       {
         title: "Contact",
         links: [
+          { label: "Contact Page", href: "/contact" },
           { label: "+91 98765 43210", href: "tel:+919876543210" },
           {
             label: "hello@medico-up.example",

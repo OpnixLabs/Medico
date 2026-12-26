@@ -75,7 +75,7 @@ export function Navbar() {
             className="flex items-center gap-7"
           >
             {siteConfig.navDropdowns.map((dropdown) => (
-              <DropdownMenu key={dropdown.label}>
+              <DropdownMenu key={dropdown.label} modal={false}>
                 <DropdownMenuTrigger className="inline-flex items-center gap-1 rounded-sm py-1 text-sm font-medium text-white/95 transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60">
                   <span>{dropdown.label}</span>
                   <HugeiconsIcon

@@ -12,14 +12,20 @@ import {
   ResultsSection,
   TestimonialsSection,
 } from "./Folds";
+import { HeroMedicalIllustrations } from "./Folds/HeroSection/HeroMedicalIllustrations";
 
 export function Home() {
   return (
     <div className="flex min-h-screen flex-col bg-background font-sans text-foreground">
       <Navbar />
       <main className="flex flex-1 flex-col">
-        <HeroSection />
-        <AppShowcaseSection />
+        <div className="relative">
+          <HeroMedicalIllustrations />
+          <div className="relative z-10">
+            <HeroSection />
+            <AppShowcaseSection />
+          </div>
+        </div>
         <ComplianceTrustStrip />
         <LicenseCredentialsSection />
         <ResultsSection />

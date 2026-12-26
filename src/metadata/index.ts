@@ -1,3 +1,4 @@
+export * from "./seo/contact";
 export * from "./seo/home";
 export * from "./seo/privacy";
 export * from "./seo/root";

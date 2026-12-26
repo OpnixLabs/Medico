@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight02Icon } from "@hugeicons/core-free-icons";
+import { ArrowBigRightDashIcon } from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { motion } from "motion/react";
 import Link from "next/link";
@@ -11,8 +11,8 @@ import { BrandButton, InquiryDialog, Section } from "@/shared";
 
 const HERO_SHIMMER_PHRASES = [
   "your licensed UP shop.",
-  "a verified chemist.",
-  "your local pharmacy.",
+  "a verified local chemist.",
+  "your trusted local pharmacy.",
 ];
 
 export function HeroSection() {
@@ -25,7 +25,7 @@ export function HeroSection() {
       padding="none"
       className="flex flex-1 flex-col items-center justify-center pb-8 text-center pt-20 sm:pt-24 sm:pb-10"
     >
-      <h1 className="max-w-5xl text-4xl font-medium leading-tight tracking-tight text-foreground sm:text-5xl md:text-5xl">
+      <h1 className="max-w-5xl font-syne text-4xl font-medium leading-tight tracking-tight text-foreground sm:text-5xl md:text-6xl">
         <span className="block md:whitespace-nowrap">{lineOne}</span>
         <span className="block md:whitespace-nowrap">
           <BlurShimmerText
@@ -51,7 +51,7 @@ export function HeroSection() {
         >
           <span>{hero.primaryCta.label}</span>
           <HugeiconsIcon
-            icon={ArrowRight02Icon}
+            icon={ArrowBigRightDashIcon}
             strokeWidth={2}
             className="size-4 transition-transform group-hover:translate-x-0.5"
           />
